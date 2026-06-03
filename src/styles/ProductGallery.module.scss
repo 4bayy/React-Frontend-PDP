@@ -1,0 +1,87 @@
+.mainImage {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.mainImage:hover {
+    transform: scale(1.5);
+}
+
+.mainImageContainer {
+    overflow: hidden;
+}
+
+.thumbnailImage {
+    width: 80px;
+    height: 80px;
+    gap: 10px;
+    object-fit: cover;
+    padding: 5px;
+}
+
+.thumbnails {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    // justify-content : space;
+}
+
+.active {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.mobileDots {
+    display: none;
+}
+
+@media (max-width: 767px) {
+
+
+    .gallery {
+        width: 100%;
+    }
+
+    .mainImage {
+        height: 400px;
+    }
+
+    .thumbnails {
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: thin;
+
+        img {
+            flex-shrink: 0;
+        }
+    }
+
+    //   mobile dots 
+    .mobileDots {
+        display: flex;
+        justify-content: center;
+        gap: 6px;
+        margin-top: 8px;
+    }
+
+    .dot,
+    .activeDot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        padding :5px;
+    }
+
+    .dot {
+        background: transparent;
+        border: 1px solid #666;
+    }
+
+    .activeDot {
+        background: #000;
+    }
+}

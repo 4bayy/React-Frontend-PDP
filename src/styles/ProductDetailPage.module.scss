@@ -1,0 +1,54 @@
+.productPage {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 2rem;
+}
+
+
+.gallery {
+ 
+    // gap : 20px;
+    flex: 0 0 55%;
+
+  }
+
+.productInfo {
+    padding-top: 0; 
+  flex: 0 0 45%;
+}
+
+.gallery-container
+{
+    display: flex;
+}
+
+
+.main-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+
+/* Mobile */
+@media (max-width: 767px) {
+  .productPage {
+    flex-direction: column;
+    padding:30px;
+  }
+
+  .gallery,
+  .productInfo {
+    width: 100%;
+  }
+
+  .thumbnails {
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: thin;
+
+    img {
+      flex-shrink: 0;
+    }
+  }
+}

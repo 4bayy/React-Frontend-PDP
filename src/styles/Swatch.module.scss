@@ -1,0 +1,33 @@
+.swatchContainer {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+}
+
+.swatch {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    cursor: pointer;
+    transition: 0.2s ease;
+    padding: 5px;
+}
+
+.swatch:hover {
+    transform: scale(1.1);
+}
+
+.swatch.active {
+    border-color: black;
+    box-shadow: 0 0 0 2px #ddd;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.swatch.disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}

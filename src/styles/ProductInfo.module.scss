@@ -1,0 +1,78 @@
+.container {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-left: 30px;
+    max-width: 400px;
+}
+
+.offer {
+    display: inline-block;
+    background: #000;
+    color: #fff;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    width: fit-content;
+}
+
+.originalPrice {
+    text-decoration: line-through;
+    color: gray;
+    margin-left: 8px;
+}
+
+.salePrice {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.brand {
+    font-size: 14px;
+    color: #666;
+    font-weight: 500;
+}
+
+.title {
+    margin: 0;
+    font-family: ValueSansProBold;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 35px;
+    color: rgb(51, 70, 57);
+}
+
+.price {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111;
+}
+
+.description {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.4;
+}
+
+.button {
+    margin-top: 10px;
+    padding: 12px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+
+    &:hover {
+        background: #222;
+    }
+}
+
+@media (max-width: 767px) {
+    .container {
+        max-width: 100%;
+        padding: 12px;
+    }
+}
