@@ -140,7 +140,7 @@ Redux Toolkit or Context API was not introduced to keep the implementation focus
 
 
 ## Optimisation For Light House Score
-
+Added Screenshot in Doc Folder
 * Used Memmoisation to avoid recalculation of salesprice 
 ```bash
   const calculateSalePrice = React.useMemo(() => {
