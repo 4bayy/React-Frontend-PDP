@@ -18,7 +18,6 @@ export default function ProductInfo({ product }: { product: Product }) {
     ? sizes.find((s) => s.size === selectedSize)
     : null;
 
-
   const handleAddToCart = () => {
     if (!selectedColor || !selectedSize) {
       alert("Please select color and size before adding to cart.");
@@ -47,9 +46,8 @@ export default function ProductInfo({ product }: { product: Product }) {
       const salePrice = price - (price * discount) / 100;
       return salePrice;
     };
-  }, []);
+  }, [product.price, product.discountPercentage]);
 
-  
   useEffect(() => {
     setQuantity(1);
   }, [selectedSize]);

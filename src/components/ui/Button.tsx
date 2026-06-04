@@ -17,6 +17,7 @@ const Button = ({
 }: ButtonProps) => {
   return (
     <button
+      aria-label="Button"
       type={type}
       onClick={onClick}
       disabled={disabled}

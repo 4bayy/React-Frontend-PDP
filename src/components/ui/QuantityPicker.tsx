@@ -23,6 +23,7 @@ const QuantityPicker = ({
   return (
     <div className={styles.quantityPicker}>
       <button
+        aria-label="Decrease quantity"
         type="button"
         onClick={decrease}
         disabled={value <= 1}
@@ -33,6 +34,7 @@ const QuantityPicker = ({
       <span>{value}</span>
 
       <button
+        aria-label="Increase quantity"
         type="button"
         onClick={increase}
         disabled={value >= stock}

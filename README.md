@@ -127,9 +127,6 @@ The project uses static/mock product data. In a production application, product 
 
 Cart persistence is implemented using browser localStorage. This works well for guest users but would typically be synchronized with a backend service for authenticated users.
 
-### Simplified Inventory Model
-
-Inventory is tracked at the size level only.
 
 ### No Authentication
 
@@ -142,6 +139,20 @@ Redux Toolkit or Context API was not introduced to keep the implementation focus
 ---
 
 
+## Optimisation For Light House Score
+
+* Used Memmoisation to avoid recalculation of salesprice 
+```bash
+  const calculateSalePrice = React.useMemo(() => {
+    return (price: number, discount: number) => {
+      const salePrice = price - (price * discount) / 100;
+      return salePrice;
+    };
+  }, [product.price, product.discountPercentage]);
+
+```
+* Lazy Loaded Images 
+* Added Accesebiltiy to Button and tags
 
 ## Tech Stack
 

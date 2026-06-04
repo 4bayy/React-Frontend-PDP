@@ -50,6 +50,7 @@ const ProductDetails = ({ description, reviews }: ProductDetailsProps) => {
       <div className={styles.tabs}>
         {tabs.map((tab) => (
           <button
+            aria-label={`Select ${tab} tab`}
             key={tab}
             type="button"
             onClick={() => setActiveTab(tab)}

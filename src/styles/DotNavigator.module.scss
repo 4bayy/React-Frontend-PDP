@@ -1,0 +1,36 @@
+.mobileDots {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .mobileDots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .dot,
+  .activeDot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+  }
+
+  .dot {
+    background-color: transparent;
+    border: 1px solid #666;
+  }
+
+  .activeDot {
+    background-color: #000;
+    border: 1px solid #000;
+    transform: scale(1.2);
+  }
+}
