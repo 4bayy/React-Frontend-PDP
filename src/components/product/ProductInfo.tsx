@@ -18,10 +18,6 @@ export default function ProductInfo({ product }: { product: Product }) {
     ? sizes.find((s) => s.size === selectedSize)
     : null;
 
-  console.log("Selected Variant:", selectedVariant);
-  console.log("Selected Color:", selectedColor);
-  console.log("Selected Size:", selectedSize);
-  console.log("Selected Quantity:", quantity);
 
   const handleAddToCart = () => {
     if (!selectedColor || !selectedSize) {
@@ -38,7 +34,6 @@ export default function ProductInfo({ product }: { product: Product }) {
       price: product.price,
     };
 
-    console.log("Adding to cart:", cartItem);
     const existingCart = JSON.parse(localStorage.getItem("cart") || "[]");
 
     existingCart.push(cartItem);

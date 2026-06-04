@@ -33,7 +33,6 @@ export default function ProductDetailPage() {
 
   if (!product) return <p>Product not found</p>;
 
-  console.log("Product Data:", product);
   return (
     <section className={styles.productPage}>
       <div className={styles.gallery}>

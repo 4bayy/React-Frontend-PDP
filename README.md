@@ -5,7 +5,6 @@
 ## Overview
 
 This project is a responsive Product Detail Page (PDP) built with React, TypeScript, and SCSS Modules. It provides a modern e-commerce product experience including image gallery, color and size selection, quantity management, cart functionality, and responsive layouts for desktop and mobile devices.
-
 ---
 
 ## Setup Instructions

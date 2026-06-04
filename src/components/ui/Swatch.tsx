@@ -15,7 +15,6 @@ type Color = {
 export default function Swatch({ colors, onSelect }: SwatchProps) {
 
   const handleClick = (color: string) => {
-    console.log("Swatch clicked");
     onSelect(color);
   };
     return (
